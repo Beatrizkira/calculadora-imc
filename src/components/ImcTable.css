@@ -1,0 +1,72 @@
+#result-container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    color: #fff;
+    width: 400px;
+}
+
+#result-container h3 {
+    color: #ccc;
+    border-bottom: 1px solid #444;
+    padding-bottom: .5rem;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+#imc-table {
+    margin-bottom: 1.5rem;
+    font-size: .8rem;
+}
+
+.table-header {
+    font-weight: bold;
+    color: #ccc;
+}
+
+.table-header, .table-data {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: .5rem;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid #444;
+}
+
+.table-header h4,
+.table-data p {
+    flex: 1;
+}
+
+.table-header h4:nth-child(3),
+.table-data p:nth-child(3) {
+    text-align: right;
+}
+
+#back-btn {
+    align-self: center;
+}
+
+#imc-number, #imc-info {
+    font-size: 1.4rem;
+}
+
+#imc-number span, #imc-info span{
+    font-weight: bold;
+}
+
+.good {
+    color: #6aab32;
+}
+
+.low {
+    color: #dbce23;
+}
+
+.medium {
+    color: #db7d23;
+}
+
+.high {
+    color: #db2323;
+}
